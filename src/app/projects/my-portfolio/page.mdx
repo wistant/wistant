@@ -1,6 +1,7 @@
 import { getCurrentLanguage } from "@/lib/dictionary";
 import ProjectPostLayout from "@/components/projects/project-post-layout";
 import { getPageMetadata } from "@/config/metadata";
+import { ImageViewer } from '@/components/mdx/media-viewer'; // Ensure ImageViewer is imported
 
 export async function generateMetadata() {
   const lang = await getCurrentLanguage();
@@ -17,46 +18,68 @@ export default async function Layout(props) {
 }
 
 export const projectData = {
-  title: "My POrtfolio",
-  description: "High-performance production-grade portfolio with 3D elements and smooth transitions.",
+  title: "My Premium Portfolio - Wistant.me",
+  description: "A high-performance, production-grade personal portfolio showcasing advanced UI/UX, 3D elements, and fluid animations built with Next.js, Three.js, and Framer Motion.",
   dates: "March 2026",
   active: true,
   order: 6,
   status: "completed",
   category: "personal",
-  image: "/portfolio/portfolio/th.png",
-  tags: ["Next.js", "TypeScript", "Three.js", "Framer Motion", "GSAP"],
+  image: "/portfolio/portfolio/th.png", // Main thumbnail
+  tags: ["Next.js", "TypeScript", "Three.js", "Framer Motion", "GSAP", "UI/UX", "Web Development"],
   links: [
     { type: "website", href: "https://wistant.vercel.app" },
     { type: "github", href: "https://github.com/wistant/wistant.me" }
   ],
-  images: ["/portfolio/creative-portfolio-website/th.png"],
+  images: ["/portfolio/portfolio/th.png", "/portfolio/portfolio/blog.png", "/portfolio/portfolio/work.png", "/portfolio/portfolio/about.png"], // All images
 }
 
-# <L en="Creative Portfolio Website" fr="Site Portfolio Créatif" />
-<L 
-  en="A production-grade creative portfolio engineered to demonstrate high-level proficiency in AI and modern web architectures." 
-  fr="Un portfolio créatif de niveau production conçu pour démontrer une maîtrise avancée de l'IA et des architectures web modernes."
-/>
+---
 
-![Portfolio Hero](/portfolio/portfolio/th.png)
+This project details the creation of my personal portfolio website, Wistant.me. Far beyond a static resume, this platform is engineered as a high-performance, production-grade showcase of my expertise in software architecture, advanced front-end development, and immersive user experience design. The goal was to build a digital identity that not only presents my work but also embodies the quality and innovation I bring to every project.
 
-## <L en="Engineering the Supreme Portfolio" fr="L'Ingénierie du Portfolio Suprême" />
-<L 
-  en="This project represents my vision of a modern developer's landing page: sober, high-performance, and technically deep. It transcends traditional static sites by offering a high-performance interactive experience." 
-  fr="Ce projet représente ma vision d'une page d'accueil de développeur moderne : sobre, performante et techniquement approfondie. Il transcende les sites statiques traditionnels en offrant une expérience interactive haute performance."
-/>
+## The Vision: Blending Technical Rigor with Aesthetic Excellence
 
-### <L en="Immersive 3D Experience" fr="Expérience 3D Immersive" />
-- **<L en="Interactive 3D Lanyard" fr="Lanyard 3D Interactif" />**: <L en="A physically simulated 3D ID card that reacts to mouse movements." fr="Une carte d'identité 3D simulée physiquement qui réagit aux mouvements de la souris." />
-- **<L en="Hyperspeed Backgrounds" fr="Fonds Hyperspeed" />**: <L en="Shader-based distortion effects for a futuristic Web3 aesthetic." fr="Effets de distorsion basés sur des shaders pour une esthétique Web3 futuriste." />
+The core philosophy behind Wistant.me was to merge robust technical foundations with a visually stunning and fluid user interface. This involved meticulous attention to detail in UI/UX, ensuring that every interaction feels intuitive and premium. The design prioritizes clarity, performance, and a distinctive aesthetic that reflects a modern engineering approach.
 
-### <L en="Performance & Scaling" fr="Performance et Optimisation" />
-<L 
-  en="Engineering a custom rendering pipeline using Instanced Meshes and aggressive DRaco compression reduced initial load time by 60%." 
-  fr="L'ingénierie d'un pipeline de rendu personnalisé utilisant des maillages instanciés et une compression DRaco agressive a réduit le temps de chargement initial de 60%."
-/>
+At the start of my career, I immersed myself in full-stack development before evolving into a software architect. Over the past 2+ years, I've built scalable digital platforms across Web, Mobile, and Desktop, contributed heavily to Open Source, and competed in multiple hackathons for the thrill of building under pressure. Today, my focus is on engineering resilient systems that bridge the gap between robust technical architecture and polished user experiences.
 
-- **<L en="Cross-platform Optimization" fr="Optimisation Cross-platform" />**
-- **<L en="Bilingual implementation" fr="Mise en œuvre bilingue" />**
-- **<L en="Theme Engine" fr="Moteur de Thèmes" />**
+<ImageViewer src="/portfolio/portfolio/about.png" width={1200} height={675} />
+
+My methodology begins with product vision, scales through rigorous system architecture, and culminates in elite code quality. Deeply rooted in Open Source, my goal is to forge distributed infrastructures and high-end digital experiences designed for global impact.
+
+---
+
+## Core Architectural Principles & Technical Stack
+
+Wistant.me is built on a foundation of cutting-edge web technologies, chosen for their performance, scalability, and developer experience.
+
+*   **Next.js & TypeScript**: The backbone of the application, providing a type-safe, server-rendered environment for optimal performance and maintainability. This ensures a robust and scalable architecture capable of handling complex interactions.
+*   **Three.js**: Integrated for immersive 3D elements, adding a unique visual dimension to the portfolio. This technology allows for dynamic and engaging visual storytelling, setting the site apart.
+*   **Framer Motion & GSAP**: Employed for fluid animations and smooth transitions, creating a delightful and responsive user experience. These libraries ensure that the UI is not just functional but also aesthetically pleasing and highly interactive.
+
+This combination of technologies allows for a highly performant, visually rich, and technically sophisticated platform.
+
+---
+
+## Dynamic Content: Insights & Featured Work
+
+The portfolio serves as a dynamic hub for my professional journey, featuring both insightful articles and a curated showcase of my projects.
+
+### Blog: Insights & Reflections
+
+This section offers deep dives into software architecture, cross-platform development, and modern engineering trends. It's a space for sharing knowledge and demonstrating thought leadership.
+
+<ImageViewer src="/portfolio/portfolio/blog.png" width={1200} height={675} />
+
+### Featured Work: A Curated Showcase
+
+A curated selection of my contributions, ranging from Open Source projects to production-grade SaaS and robust distributed systems. Each entry highlights the technical challenges overcome and the impact delivered.
+
+<ImageViewer src="/portfolio/portfolio/work.png" width={1200} height={675} />
+
+---
+
+## Impact & Conclusion: Engineering for Global Impact
+
+Wistant.me is more than just a portfolio; it's a living testament to my commitment to engineering excellence and innovative design. It showcases my ability to build resilient systems that bridge robust technical architecture with polished user experiences, designed for global impact. This project underscores my philosophy: to forge high-end digital experiences that are both technically sound and aesthetically superior.
