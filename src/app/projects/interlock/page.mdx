@@ -1,6 +1,7 @@
 import { getCurrentLanguage } from "@/lib/dictionary";
 import ProjectPostLayout from "@/components/projects/project-post-layout";
 import { getPageMetadata } from "@/config/metadata";
+import { ImageViewer } from '@/components/mdx/media-viewer'; // Ensure ImageViewer is imported
 
 export async function generateMetadata() {
   const lang = await getCurrentLanguage();
@@ -11,67 +12,141 @@ export async function generateMetadata() {
   });
 }
 
+export default async function Layout(props) {
+    const lang = await getCurrentLanguage();
+    return <ProjectPostLayout project={projectData} lang={lang}>{props.children}</ProjectPostLayout>;
+}
+
 export const projectData = {
-  title: "Interlock",
-  description: "Next-generation security for the decentralized web. Empowering finance through seamless harmony and state-of-the-art encryption.",
+  title: "Interlock - Next-Gen Decentralized Finance",
+  description: "Development of 'Interlock', a platform redefining finance through next-generation security, seamless harmony, and state-of-the-art encryption for the decentralized web.",
   dates: "December 2024",
   active: true,
   order: 1,
   status: "completed",
   category: "client",
-  image: "/portfolio/interlock/th.png",
-  tags: ["Next.js", "TypeScript", "React", "Framer", "Redux","JavaScript","Query"],
-  links: [{ type: "website", href: "https://interlock.network" }],
+  image: "/portfolio/interlock-landing/interlock.app.png", // Using a more representative image for the project page
+  tags: ["Next.js", "TypeScript", "React", "Framer Motion", "Redux", "Web3", "Security", "FinTech"],
+  links: [
+      { type: "website", href: "https://interlock.network" },
+      { type: "Github", href: "https://github.com/wistant/interlock-landing" }
+  ],
   images: [
-    "/portfolio/interlock/th.png",
-    "/portfolio/interlock/interlock.app.png",
-    "/portfolio/interlock/interlock.product.png",
-    "/portfolio/interlock/interlock.services.png",
-    "/portfolio/interlock/interlock.ressources.png",
-    "/portfolio/interlock/interlock.partners.png",
-    "/portfolio/interlock/interlock.footer.png"
+    "/portfolio/interlock-landing/th.png",
+    "/portfolio/interlock-landing/interlock.app.png",
+    "/portfolio/interlock-landing/interlock.product.png",
+    "/portfolio/interlock-landing/interlock.services.png",
+    "/portfolio/interlock-landing/interlock.ressources.png",
+    "/portfolio/interlock-landing/interlock.partners.png",
+    "/portfolio/interlock-landing/interlock.footer.png"
   ],
 }
 
-# Interlock Security
-Next-generation security for the decentralized web. Empowering finance through seamless harmony and state-of-the-art encryption.
+## Project Overview: Interlock - Empowering Decentralized Finance
 
-## Core Pillars
+Interlock is a cutting-edge platform designed to redefine the future of finance by integrating next-generation security with the decentralized web. This project focused on developing a robust and intuitive system that brings seamless harmony and state-of-the-art encryption to financial operations. My role involved crafting a user experience that is both powerful and accessible, ensuring clients can manage their finances with unparalleled confidence.
 
-### Advanced Security Measures
-Your security is our top priority. With state-of-the-art encryption and security protocols, rest assured that your financial data is safeguarded at all times. Powered by <TechBadge name="TypeScript" /> and <TechBadge name="Blockchain" /> protocols.
-<img src="/portfolio/interlock/interlock.app.png" alt="Interlock App Interface" />
+The core mission of Interlock is to empower users through innovative solutions tailored to the evolving needs of modern finance, moving beyond traditional banking limitations.
 
-### Streamlined App Intergrations
-Say goodbye to the complexities of traditional banking. Our intuitive platforms and tools simplify financial processes, making managing your money effortless.
-<img src="/portfolio/interlock/interlock.product.png" alt="Interlock Product View" />
-<img src="/portfolio/interlock/interlock.services.png" alt="Interlock Services" />
-
-### Different Card for Different Folks
-We revolutionize the way you make payments, offering a secure, convenient, and contactless way to complete transactions.
-<img src="/portfolio/interlock/interlock.partners.png" alt="Interlock Partnerships" />
-
-
-## Why Choose Us
-
-- **Innovation**: We're at the forefront of fintech innovation, constantly pushing the boundaries to bring you the latest advancements in finance and technology using <TechBadge name="Next" />.
-- **Transparency**: We believe in transparency and accountability. No hidden fees, no fine print – just straightforward, honest service.
-<img src="/portfolio/interlock/interlock.ressources.png" alt="Interlock Resources" />
-
-- **Reliability**: With a track record of reliability and trustworthiness, you can count on us to deliver on our promises and exceed your expectations.
-- **Scalability**: Engineered for global reach with <TechBadge name="Vercel" /> infrastructure.
-<img src="/portfolio/interlock/interlock.footer.png" alt="Interlock Footer" />
+<ImageViewer src="/portfolio/interlock-landing/interlock.app.png" width={1200} height={675} />
 
 ---
 
-### Your Personal finances, a few taps away
+## The Interlock Vision: Seamless Harmony in Finance
 
-- At least 10 characters
-- Customized card with a unique design
-- Spend up to $100,000 per month
-- Access to all features
+Interlock stands at the forefront where finance meets technology. We are dedicated to creating a financial ecosystem that is intuitive, secure, and forward-thinking. Our vision is to simplify complex financial processes, making money management effortless and accessible to everyone.
 
-export default async function Layout(props) {
-  const lang = await getCurrentLanguage();
-  return <ProjectPostLayout project={projectData} lang={lang}>{props.children}</ProjectPostLayout>;
-}
+#### Welcome to a Financial Revolution
+Spend smarter, lower your bills, get cashback on everything you buy, and unlock credit to grow your business. Interlock is your gateway to a new era of financial freedom and efficiency.
+
+---
+
+## Core Offerings: What Interlock Delivers
+
+Interlock provides a comprehensive suite of features designed to enhance your financial security and streamline your operations.
+
+<ImageViewer src="/portfolio/interlock-landing/interlock.product.png" width={1200} height={675} />
+
+#### Advanced Security Measures
+Your security is our top priority. With state-of-the-art encryption and robust security protocols, Interlock ensures your financial data is safeguarded at all times, providing peace of mind in the decentralized landscape.
+
+#### Streamlined App Integrations
+Say goodbye to the complexities of traditional banking. Our intuitive platforms and tools simplify financial processes, making managing your money effortless through seamless app integrations.
+
+#### Different Card for Different Folks
+Interlock revolutionizes the way you make payments, offering secure, convenient, and contactless options tailored to your diverse needs. Experience flexibility with cards designed for every aspect of your financial life.
+
+---
+
+## Why Choose Interlock: Pillars of Trust
+
+Interlock is built on a foundation of core values that drive our innovation and commitment to our users.
+
+<ImageViewer src="/portfolio/interlock-landing/interlock.partners.png" width={1200} height={675} />
+
+We are at the forefront of FinTech innovation, constantly pushing boundaries to bring you the latest advancements in finance and technology. Our solutions are designed to evolve with the market, keeping you ahead.
+We believe in transparency and accountability. With Interlock, there are no hidden fees, no fine print – just straightforward, honest service that you can trust.
+
+With a proven track record of reliability and trustworthiness, you can count on Interlock to deliver on its promises and exceed your expectations, ensuring consistent performance and support.
+Our platform is built for growth. Whether you're an individual managing personal finances or a business scaling operations, Interlock provides the robust infrastructure needed to expand without limitations.
+
+---
+
+## Your Personal Finances, Simplified
+
+Access and manage your personal finances with unprecedented ease, just a few taps away.
+
+<ImageViewer src="/portfolio/interlock-landing/interlock.services.png" width={1200} height={675} />
+
+#### Personalized Control
+Enjoy a highly customizable experience with features like personalized cards and spending limits.
+*   At least 10 characters for customization
+*   Customized card with a unique design
+*   Spend up to $100,000 per month
+*   Access to all advanced features
+
+---
+
+## Resources & Ecosystem
+
+Interlock provides a rich ecosystem of resources and integrations to support your financial journey.
+
+<ImageViewer src="/portfolio/interlock-landing/interlock.ressources.png" width={1200} height={675} />
+
+#### Comprehensive Support
+Access a wide range of resources including news, events, government insights, and a dedicated help center.
+*   **Solutions & News**: Stay updated with the latest developments.
+*   **Events & Government**: Engage with the community and regulatory insights.
+*   **Media Kit & Help Centre**: Essential tools and support for users.
+
+#### Community & Development
+Connect with the Interlock community and explore development resources.
+*   **Marketplaces & GitHub**: Engage with our open-source initiatives and developer community.
+*   **Settings & Releases**: Manage your preferences and track platform updates.
+*   **Contact & Support**: Direct channels for assistance and inquiries.
+
+---
+
+## Technical Highlights & Implementation
+
+The development of Interlock involved a sophisticated blend of modern web technologies to ensure security, performance, and a seamless user experience.
+
+*   **Next.js & TypeScript**: Providing a robust, type-safe, and performant foundation for the entire application, leveraging server-side rendering for optimal security and UX.
+*   **React & Framer Motion**: Utilized for building dynamic, interactive user interfaces with fluid animations, enhancing user engagement and visual appeal.
+*   **Redux & GraphQL**: Employed for efficient state management and flexible data fetching, ensuring a scalable and responsive application architecture.
+*   **Web3 Integration**: Designed with a focus on decentralized finance principles, ensuring compatibility and security within the blockchain ecosystem.
+
+This project demonstrates a strong command of these technologies to deliver a secure, scalable, and highly interactive FinTech platform.
+
+---
+
+#### Impact & Conclusion: The Future of Finance
+
+Interlock successfully communicates a bold vision for the future of decentralized finance. It serves as a compelling portfolio piece, highlighting expertise in:
+
+*   **Advanced FinTech Development**: Crafting secure and innovative financial solutions.
+*   **Decentralized Web Integration**: Implementing robust features within the Web3 ecosystem.
+*   **Complex Front-end Engineering**: Building sophisticated user interfaces with modern frameworks.
+*   **Security & Encryption**: Prioritizing state-of-the-art protocols for data protection.
+
+This project underscores my ability to translate complex financial concepts into tangible, secure, and engaging digital experiences, setting a new standard for FinTech innovation.
