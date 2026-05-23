@@ -1,6 +1,7 @@
 import { getCurrentLanguage } from "@/lib/dictionary";
 import ProjectPostLayout from "@/components/projects/project-post-layout";
 import { getPageMetadata } from "@/config/metadata";
+import { ImageViewer } from '@/components/mdx/media-viewer'; // Ensure ImageViewer is imported
 
 export async function generateMetadata() {
     const lang = await getCurrentLanguage();
@@ -17,186 +18,84 @@ export default async function Layout(props) {
 }
 
 export const projectData = {
-    title: "Navi - Landing page",
-    description: "",
+    title: "Navi - Futuristic Interface Landing Page",
+    description: "A visionary landing page for 'Navi', a futuristic interface designed for seamless interaction with 'The Wired'. Showcases advanced UI/UX, Three.js, and Framer Motion.",
     dates: "Feb 2026",
     active: true,
     order: 7,
     status: "completed",
     category: "personal",
-    image: "/portfolio/navi-landing/th.png",
-    tags: ["Next.js", "TypeScript", "Three.js", "Framer", "JavaScript"],
+    image: "/portfolio/navi-landing/Navi.png", // Main project image
+    tags: ["Next.js", "TypeScript", "Three.js", "Framer", "JavaScript", "UI/UX", "Animation"],
     links: [
-        { type: "website", href: "https://wistant.vercel.app" },
-        { type: "github", href: "https://github.com/wistant/wistant.me" }
+        { type: "website", href: "https://wistant.vercel.app" }, // Live demo
+        { type: "github", href: "https://github.com/wistant/wistant.me" } // Project repository
     ],
-    images: ["/portfolio/navi-landing/th.png"],
+    images: ["/portfolio/navi-landing/Navi.png", "/portfolio/navi-landing/th.png", "/portfolio/navi-landing/about.png", "/portfolio/navi-landing/integretions.png", "/portfolio/navi-landing/faq.png"],
 }
 
-Navi Logo
-Home
-Features
-Integrations
-FAQs
-Lain
-.̵̰̣̗̜͙̂̿̔͐̊̀̾̀́͘̕͘͝ͅ.̸̭̪̭̙̗̹͉̃.̶̗͍̻̊͗̒̉͑̊͑͆̚.̸̪͓̘͔̰͚̝̠͙̻̓ͅͅ.̴̧̞͙͈̩̖̤̻̭̰̘̙͇͇̪̓̑͆̒̚.̸̨̧̠̤̮̒̅͐́͊̂̄̏͛̌̍͝.̸̟̻͍͕͎̣͎̣̪̱̲̒͌́̄̓̓͌͒͌̓͌̓͝͠.̴̨̠̺̥̣͎̼̑̓͌̎̉̈́͘͝
-✨ 9.5M users connected
-Access The Wired, Through Navi
+This project involved developing "Navi," a cutting-edge landing page to introduce a revolutionary interface for "The Wired," a conceptual digital realm. My goal was to bring this futuristic vision to life through advanced front-end engineering and immersive UI/UX design.
 
-Navi is your gateway to The Wired—intuitive, powerful, and designed to adapt to you.
-Market leaders that use Navi
-AmazonAppleCanonCoca-ColaDiscordPayPalSonyYouTubeAmazonAppleCanonCoca-ColaDiscordPayPalSonyYouTube
-✶Introducing Navi
-Your creative process deserves better. You're striving to connect seamlessly to The Wired, but traditional tools and devices hold you back with outdated interfaces and cumbersome setups.That's why we built Navi.
-✶Features
-Where power meets simplicity
-Avatar 1
-Avatar 2
-Avatar 3
-Avatar 4
-Collaborate in The Wired
+Navi represents a tool that adapts seamlessly to its users, transcending traditional digital barriers. The landing page conveys how Navi empowers users to connect, create, and explore the digital world with unprecedented fluidity.
 
-Connect and collaborate with others in real time within The Wired, ensuring seamless and synchronized interactions.
 
-Experience true connection
-Incredible GIF
+## Key Features & Innovations
 
-with technology.
-Seamless Wired Connectivity
+Navi's landing page highlights groundbreaking features designed to enhance user engagement and demonstrate its innovative edge.
 
-Navi bridges the gap between the physical and digital worlds, giving you instantaneous access to The Wired for communication, creation, and exploration.
-Navi GIF
-Listening...
-Voice-Activated Commands
+<ImageViewer src="/portfolio/navi-landing/about.png" width={1200} height={675} />
 
-Control Navi and navigate The Wired using intuitive voice commands for a hands-free experience.
-✶Voice-Activated Interface
-✶Augmented Reality Overlays
-✶Biometric Security
-✶Neural Interface Compatibility
-✶Virtual Proxy Access
-✶Adaptive Interface
-✶Persona Manager
-✶Integrations
-Seamlessly Integrated with The Wired
+---
 
-Navi is engineered to connect effortlessly with the digital tools that power your workflow, creating a unified presence within The Wired.
-Figma icon
-Figma
+## Seamless Integrations: Connecting Your Digital Ecosystem
 
-Figma acts as your portal to seamless collaborative design, connecting creators in The Wired.
-Notion icon
-Notion
+Navi integrates effortlessly with existing digital tools, fostering a unified presence within "The Wired" and emphasizing a streamlined workflow.
 
-Notion serves as a central hub in The Wired, organizing and managing your digital thoughts effortlessly.
-Slack icon
-Slack
+<ImageViewer src="/portfolio/navi-landing/integretions.png" width={1200} height={675} />
 
-Slack enables synchronized communication within The Wired, making teamwork instantaneous and efficient.
-Relume icon
-Relume
+*   **Figma**: Collaborative design portal.
+*   **Notion**: Central hub for digital thoughts.
+*   **Slack**: Synchronized communication and teamwork.
+*   **Relume**: Simplifies web creation.
+*   **Framer**: Transforms concepts into reality.
+*   **GitHub**: Powers collaboration and innovation.
 
-Relume simplifies web creation, providing the tools to craft your own presence in The Wired.
-Framer icon
-Framer
+---
 
-Framer transforms concepts into reality, bridging creativity and functionality in The Wired.
-GitHub icon
-GitHub
+## Frequently Asked Questions (FAQs)
 
-GitHub powers collaboration and innovation, bridging development and teamwork
-Figma icon
-Figma
+<ImageViewer src="/portfolio/navi-landing/faq.png" width={1200} height={675} />
 
-Figma acts as your portal to seamless collaborative design, connecting creators in The Wired.
-Notion icon
-Notion
+Common questions about Navi and its capabilities:
 
-Notion serves as a central hub in The Wired, organizing and managing your digital thoughts effortlessly.
-Slack icon
-Slack
+*   **How is Navi different?** Navi redefines interaction by offering a seamless, intuitive, and adaptive gateway to "The Wired."
+*   **Learning curve?** Navi minimizes the learning curve through its adaptive interface and voice commands.
+*   **Version control?** Navi integrates with systems like GitHub, streamlining collaborative development.
+*   **Offline access?** Navi offers local caching and offline synchronization for certain functionalities.
+*   **Collaboration?** Navi enables real-time co-creation and live feedback within shared workspaces.
 
-Slack enables synchronized communication within The Wired, making teamwork instantaneous and efficient.
-Relume icon
-Relume
+---
 
-Relume simplifies web creation, providing the tools to craft your own presence in The Wired.
-Framer icon
-Framer
+## Technical Highlights & Implementation
 
-Framer transforms concepts into reality, bridging creativity and functionality in The Wired.
-GitHub icon
-GitHub
+The Navi landing page showcases modern web technologies, pushing boundaries in interactive design and performance.
 
-GitHub powers collaboration and innovation, bridging development and teamwork
-GitHub icon
-GitHub
+*   **Next.js & TypeScript**: Robust, type-safe, and performant foundation with server-side rendering for optimal SEO and UX.
+*   **Three.js**: Immersive 3D graphics and interactive elements bring "The Wired" to life with stunning visual fidelity.
+*   **Framer Motion**: Fluid, engaging animations and transitions create a smooth, intuitive, and delightful user interface.
+*   **JavaScript**: Core language binding these technologies, enabling dynamic content and complex client-side logic.
 
-GitHub powers collaboration and innovation, bridging development and teamwork
-Framer icon
-Framer
+This project demonstrates a strong command of these technologies to deliver a visually rich and highly interactive user experience.
 
-Framer transforms concepts into reality, bridging creativity and functionality in The Wired.
-Relume icon
-Relume
+---
 
-Relume simplifies web creation, providing the tools to craft your own presence in The Wired.
-Slack icon
-Slack
+## Impact & Conclusion
 
-Slack enables synchronized communication within The Wired, making teamwork instantaneous and efficient.
-Notion icon
-Notion
+The Navi landing page successfully communicates a bold vision for future digital interaction. It serves as a compelling portfolio piece, highlighting expertise in:
 
-Notion serves as a central hub in The Wired, organizing and managing your digital thoughts effortlessly.
-Figma icon
-Figma
+*   **Advanced UI/UX Design**: Crafting intuitive and visually stunning interfaces.
+*   **Complex Front-end Development**: Implementing sophisticated features with modern frameworks.
+*   **3D Graphics Integration**: Leveraging Three.js for immersive visual storytelling.
+*   **Performance Optimization**: Ensuring a smooth experience even with rich interactive elements.
 
-Figma acts as your portal to seamless collaborative design, connecting creators in The Wired.
-GitHub icon
-GitHub
-
-GitHub powers collaboration and innovation, bridging development and teamwork
-Framer icon
-Framer
-
-Framer transforms concepts into reality, bridging creativity and functionality in The Wired.
-Relume icon
-Relume
-
-Relume simplifies web creation, providing the tools to craft your own presence in The Wired.
-Slack icon
-Slack
-
-Slack enables synchronized communication within The Wired, making teamwork instantaneous and efficient.
-Notion icon
-Notion
-
-Notion serves as a central hub in The Wired, organizing and managing your digital thoughts effortlessly.
-Figma icon
-Figma
-
-Figma acts as your portal to seamless collaborative design, connecting creators in The Wired.
-✶FAQs
-Questions? We've got answers.
-How is Navi different from other tools?
-Is there a learning curve?
-How does Navi handle version control?
-Can I access The Wired offline?
-How does Navi enable collaboration?
-
-Navi redefines collaboration within The Wired. Invite others to your workspace, share live feedback, and co-create in real-time, no matter where you are in the network.
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-✶Try it for free
-Navi Logo
-Contact
-Privacy Policy
-Terms & Conditions
+This project underscores my ability to translate abstract, futuristic concepts into tangible, engaging digital experiences, setting a new standard for interactive landing pages.
