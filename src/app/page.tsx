@@ -44,7 +44,7 @@ export default async function Home() {
         />
       </div>
 
-      <section className="flex text-justify flex-col gap-1 sm:gap-2 mt-1 md:mt-4">
+      <section className="flex flex-col gap-1 sm:gap-1 mt-1 md:mt-4">
         <HeroSection
           title={dict.hero.title}
           description={dict.hero.description}
