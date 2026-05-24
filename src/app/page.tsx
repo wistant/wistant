@@ -51,8 +51,6 @@ export default async function Home() {
         />
       </section>
 
-      <GlobalImpactSection />
-
       <section className="flex flex-col gap-1 sm:gap-2 mt-2 md:mt-4">
         <AboutSection
           title={dict.about.title}
@@ -100,14 +98,16 @@ export default async function Home() {
         </ShowMore>
       </section>
 
-      <section id="hackathons">
-          <HackathonsSection
-            data={hackathonsData}
-            title={dict.hackathons.title}
-            subtitle={dict.hackathons.subtitle}
-            description={dict.hackathons.description}
-          />
-      </section>
+      <GlobalImpactSection />
+
+      {/*<section id="hackathons">*/}
+      {/*    <HackathonsSection*/}
+      {/*      data={hackathonsData}*/}
+      {/*      title={dict.hackathons.title}*/}
+      {/*      subtitle={dict.hackathons.subtitle}*/}
+      {/*      description={dict.hackathons.description}*/}
+      {/*    />*/}
+      {/*</section>*/}
 
 
       

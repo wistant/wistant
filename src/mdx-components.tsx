@@ -7,6 +7,7 @@ import { PhotoStack } from "@/components/home/photo-stack"
 import { GithubCalendar } from "@/components/home/github-calendar"
 import WorkSection from "@/components/home/work-section"
 import EducationSection from "@/components/home/education-section"
+import { GlobalImpactSection } from "@/components/home/global-impact-section"
 import Image from "next/image"
 import { CodeComparison } from "@/components/ui/magicui/code-comparison"
 import { BackToProjects } from "@/components/projects/back-to-projects"
@@ -39,6 +40,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     },
     CodeComparison,
     Image,
+    GlobeImpactSection: GlobalImpactSection,
     BackToProjects,
     ImageViewer, 
     L: ({ en, fr }: { en: React.ReactNode, fr: React.ReactNode }) => {
