@@ -4,7 +4,6 @@ import BlurFade from "@/components/ui/magicui/blur-fade";
 import { HeroSection } from "@/components/home/hero-section";
 import { AboutSection } from "@/components/home/about-section";
 import ContactSection from "@/components/home/contact-section";
-import HackathonsSection from "@/components/home/hackathons-section";
 import ProjectsSection from "@/components/projects/projects-section";
 import { getDictionary } from "@/lib/dictionary";
 import { ShowMore } from "@/components/ui/show-more";
@@ -13,9 +12,7 @@ import { getPageMetadata } from "@/config/metadata";
 import { GallerySection } from "@/components/home/gallery-section";
 import BlogHome from "@/components/blog/blog-home";
 import { siteConfig } from "@/config/site";
-import { hackathonsData } from "@/data/hackathons";
 import { GlobalImpactSection } from "@/components/home/global-impact-section";
-import { TestimonialsSection } from "@/components/home/testimonials-section";
 
 const BLUR_FADE_DELAY = 0.04;
 
