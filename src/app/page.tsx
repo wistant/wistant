@@ -4,7 +4,6 @@ import BlurFade from "@/components/ui/magicui/blur-fade";
 import { HeroSection } from "@/components/home/hero-section";
 import { AboutSection } from "@/components/home/about-section";
 import ContactSection from "@/components/home/contact-section";
-import HackathonsSection from "@/components/home/hackathons-section";
 import ProjectsSection from "@/components/projects/projects-section";
 import { getDictionary } from "@/lib/dictionary";
 import { ShowMore } from "@/components/ui/show-more";
@@ -13,9 +12,7 @@ import { getPageMetadata } from "@/config/metadata";
 import { GallerySection } from "@/components/home/gallery-section";
 import BlogHome from "@/components/blog/blog-home";
 import { siteConfig } from "@/config/site";
-import { hackathonsData } from "@/data/hackathons";
 import { GlobalImpactSection } from "@/components/home/global-impact-section";
-import { TestimonialsSection } from "@/components/home/testimonials-section";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -44,16 +41,14 @@ export default async function Home() {
         />
       </div>
 
-      <section className="flex text-justify flex-col gap-1 sm:gap-2 mt-1 md:mt-4">
+      <section className="flex flex-col gap-1 sm:gap-1 mt-1 md:mt-4">
         <HeroSection
           title={dict.hero.title}
           description={dict.hero.description}
         />
       </section>
 
-      <GlobalImpactSection />
-
-      <section className="flex flex-col gap-1 sm:gap-2 mt-2 md:mt-4">
+      <section className="flex flex-col gap-1 pt-9 sm:gap-2 mt-2 md:mt-4">
         <AboutSection
           title={dict.about.title}
           content={dict.about.content}
@@ -100,14 +95,16 @@ export default async function Home() {
         </ShowMore>
       </section>
 
-      <section id="hackathons">
-          <HackathonsSection
-            data={hackathonsData}
-            title={dict.hackathons.title}
-            subtitle={dict.hackathons.subtitle}
-            description={dict.hackathons.description}
-          />
-      </section>
+      <GlobalImpactSection />
+
+      {/*<section id="hackathons">*/}
+      {/*    <HackathonsSection*/}
+      {/*      data={hackathonsData}*/}
+      {/*      title={dict.hackathons.title}*/}
+      {/*      subtitle={dict.hackathons.subtitle}*/}
+      {/*      description={dict.hackathons.description}*/}
+      {/*    />*/}
+      {/*</section>*/}
 
 
       

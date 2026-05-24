@@ -38,24 +38,24 @@ export function HeroSection({ description }: { title: string; description: strin
           {/* Text Content */}
           <div className="flex flex-col items-start gap-1 w-full"> {/* Reduced gap-3 to gap-1 */}
             <BlurFade delay={BLUR_FADE_DELAY} yOffset={8}>
-              <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl lg:text-6xl leading-tight font-clash">
-                <span>{siteConfig.name}</span>
-                <BadgeCheck
-                  className="inline-block ml-3 size-8 md:size-10 text-[#00ff22] -mt-1.5"
-                  fill="currentColor"
-                  stroke="white"
-                />
+              <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl lg:text-3xl leading-tight">
+                <span>Hi there 👋🏻😁</span>
+                {/*<BadgeCheck*/}
+                {/*  className="inline-block ml-3 size-8 md:size-10 text-blue-500 -mt-1.5"*/}
+                {/*  fill="currentColor"*/}
+                {/*  stroke="white"*/}
+                {/*/>*/}
               </h1>
             </BlurFade>
             
             <BlurFadeText
-              className="text-muted-foreground max-w-[650px] text-base md:text-lg lg:text-xl font-medium leading-relaxed"
+              className="text-muted-foreground max-w-[650px] text-base pt-1 md:text-lg lg:text-xl font-cabinet leading-relaxed"
               delay={BLUR_FADE_DELAY}
               text={description}
             />
             
             <BlurFade delay={BLUR_FADE_DELAY * 2}>
-              <div className="flex flex-wrap items-center gap-2 pt-2 w-full"> {/* Reduced pt-4 to pt-2 */}
+              <div className="flex flex-wrap items-center gap-2 pt-2 w-full font-cabinet"> {/* Reduced pt-4 to pt-2 */}
                 
                 {/* Location & Time Group */}
                 <div className={sharedBadgeClasses}>
