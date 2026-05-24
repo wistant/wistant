@@ -1,0 +1,139 @@
+import { getCurrentLanguage } from "@/lib/dictionary";
+import ProjectPostLayout from "@/components/projects/project-post-layout";
+import { getPageMetadata } from "@/config/metadata";
+import { ImageViewer } from '@/components/mdx/media-viewer'; // Ensure ImageViewer is imported
+
+export async function generateMetadata() {
+  const lang = await getCurrentLanguage();
+  return getPageMetadata(lang, {
+    title: projectData.title,
+    description: projectData.description,
+    image: projectData.image,
+  });
+}
+
+export default async function Layout(props) {
+    const lang = await getCurrentLanguage();
+    return <ProjectPostLayout project={projectData} lang={lang}>{props.children}</ProjectPostLayout>;
+}
+
+export const projectData = {
+  title: "Synthetix - Landing Page",
+  description: "Landing page for Synthetix, showcasing AI-driven data processing excellence with a premium, futuristic UI/UX and fluid animations.",
+  dates: "29 April 2026",
+  active: true,
+  order: 3,
+  status: "completed",
+  category: "personal",
+  image: "/portfolio/synthetix-landing/synthetix.png", // Main project image
+  tags: ["Next.js", "TypeScript", "UI/UX", "Design System", "Animation", "Framer Motion", "Tailwind CSS", "AI", "Data Processing"],
+  links: [
+    { type: "website", href: "https://wistant-synthetix.vercel.app" }, // Live demo of the landing page
+    { type: "github", href: "https://github.com/wistant/synthetix-landing" } // Repository for the landing page
+  ],
+  images: [
+    "/portfolio/synthetix-landing/features.png",
+    "/portfolio/synthetix-landing/services.png",
+    "/portfolio/synthetix-landing/synthetix.png",
+    "/portfolio/synthetix-landing/contact-us.png"
+  ],
+}
+
+---
+
+This project details my comprehensive involvement in the design and development of the high-fidelity landing page for "Synthetix," a conceptual platform championing AI for data processing excellence. My primary objective was to translate Synthetix's advanced capabilities-AI-driven efficiency, predictive modeling, and robust automation-into an exceptionally polished, visually stunning, and intuitively navigable web experience. This endeavor was not merely about presenting features; it was about crafting a compelling digital narrative that deeply resonates with businesses seeking cutting-edge solutions, conveying precision, performance, and innovation through a truly premium UI/UX.
+
+The core challenge lay in distilling intricate AI and data processing concepts into an engaging, accessible, and aesthetically superior interface. The landing page was meticulously engineered to communicate Synthetix's promise of unparalleled efficiency and its ability to drive excellence in every operation. Every design choice, from the subtle micro-interactions to the overarching visual hierarchy, was crafted to reflect Synthetix's unwavering commitment to technological advancement and high-performance.
+
+---
+
+## The Design Philosophy: Precision, Intelligence, and Immersive UI/UX
+
+The development of the Synthetix landing page was rigorously guided by a philosophy of absolute precision, intelligent design, and an unwavering commitment to an immersive user experience. Each section, every animation, and every interactive element was designed to communicate the platform's advanced AI capabilities with an elegance and impact that sets it apart. The overarching goal was to create an interface that not only functions flawlessly but also *feels* as robust, intelligent, and meticulously engineered as the sophisticated AI systems it represents.
+
+<ImageViewer src="/portfolio/synthetix-landing/synthetix.png" width={1200} height={675} />
+
+### Visual Language and Color Palette
+The visual language of the Synthetix landing page employs a sophisticated palette of deep purples, electric blues, and crisp whites, accented with strategic glows and subtle gradients to highlight key interactive elements and data points. This choice of colors evokes a sense of futuristic technology, intelligence, and boundless digital potential. Typography is clean, modern, and highly legible, ensuring optimal readability for complex AI concepts while maintaining a premium, high-tech aesthetic.
+
+### Micro-interactions and Animations
+Leveraging Framer Motion, the landing page incorporates fluid animations and subtle micro-interactions that significantly enhance user engagement without ever distracting from the core message. Elements subtly animate into view, interactive components provide satisfying feedback, and transitions between sections are smooth, elegant, and visually captivating. These animations contribute profoundly to the premium feel of the UI, guiding the user's eye and reinforcing the platform's cutting-edge nature.
+
+---
+
+## Core Features: Elevate Your Business with Our Solutions
+
+This section of the landing page was meticulously designed to convey Synthetix's comprehensive suite of AI-driven data processing features, emphasizing enhanced efficiency and strategic insights through compelling visual storytelling.
+
+<ImageViewer src="/portfolio/synthetix-landing/features.png" width={1200} height={675} />
+
+### Data Analytics: Unlocking Insights
+The UI visually reinforces Synthetix's capability in AI data analysis, including predictive modeling and pattern recognition. Through clean iconography, clear informational blocks, and a sense of structured data presentation, the landing page communicates how businesses can unlock profound insights from their data.
+
+### Data Visualization: Intuitive Visuals
+The landing page effectively illustrates how Synthetix transforms complex data into intuitive visuals with AI-driven dynamic graphs and charts. Visual cues and concise descriptions highlight how this simplifies understanding and decision-making.
+
+### Processing Automation: Boosting Efficiency
+Synthetix's promise of automating repetitive tasks with AI, boosting efficiency with machine learning, is conveyed through a design that emphasizes seamless, intelligent automation.
+
+### Data Storage & Retrieval: Enhanced Accessibility
+The UI showcases how Synthetix enhances data retrieval and storage with AI, ensuring fast and secure access to critical information.
+
+### Quality Management: Optimal Data Integrity
+The landing page visually reinforces Synthetix's commitment to optimal data quality. It demonstrates how AI tools analyze and cleanse data, ensuring reliability and accuracy.
+
+### Data Security & Compliance: Safeguarding Sensitive Information
+Synthetix's advanced data security and compliance features are highlighted, including AI-driven threat and anomaly detection, assuring users of robust protection for sensitive data.
+
+---
+
+## About Synthetix: Crafting Tomorrow's Innovative Solutions
+
+This section of the landing page is dedicated to communicating Synthetix's expertise, innovation, and client-centric focus, building trust and credibility through a premium visual narrative.
+
+<ImageViewer src="/portfolio/synthetix-landing/services.png" width={1200} height={675} />
+
+#### Cutting-Edge Expertise
+The design emphasizes Synthetix's over 10 years of industry experience, showcasing a team of professionals who bring a wealth of knowledge and expertise. The visual presentation conveys a commitment to delivering top-notch solutions.
+
+#### Modern Innovation
+Innovation is at the core of Synthetix. The landing page highlights the platform's dedication to staying at the forefront of technological advancements and constantly seeking new ways to improve services, providing clients with solutions that drive success.
+
+#### Client-Centric Focus
+The UI visually reinforces Synthetix's client-centric approach, demonstrating a commitment to exceeding expectations and fostering long-term relationships. This section builds trust by emphasizing dedication to a seamless client experience.
+
+---
+
+## Contact Us: Let's Start the Conversation
+
+The contact section of the Synthetix landing page is designed for clarity and ease of communication, encouraging potential clients to engage.
+
+<ImageViewer src="/portfolio/synthetix-landing/contact-us.png" width={1200} height={675} />
+
+This segment provides clear contact information-support email, careers email, phone, and fax-alongside a compelling call to action. The design is clean and professional, inviting users to discuss projects or ask questions, reinforcing Synthetix's approachable yet expert image.
+
+---
+
+## Technical Highlights & Implementation: The Frontend Engineering Behind Synthetix
+
+The development of the Synthetix landing page was a sophisticated exercise in modern web engineering, ensuring security, performance, and a seamless user experience.
+
+*   **Next.js & TypeScript**: The robust foundation for a type-safe, performant, and scalable frontend. Leveraging server-side rendering, it ensures optimal SEO, rapid load times, and an exceptional user experience, crucial for a cutting-edge platform.
+*   **Framer Motion**: Employed extensively for fluid, engaging animations and seamless transitions. This library was key to crafting a smooth, intuitive, and delightful user interface that responds dynamically to user interactions, contributing significantly to the premium feel.
+*   **Tailwind CSS**: Used for rapid and consistent UI development, ensuring a clean, modern, and responsive design across all devices. This allowed for pixel-perfect implementation of the premium aesthetic and efficient styling of complex components.
+*   **JavaScript**: The core language binding these technologies, enabling dynamic content, complex client-side logic, and interactive functionalities that define Synthetix's user experience.
+
+This project demonstrates a strong command of these technologies to deliver a visually rich, highly interactive, and technically sophisticated landing page.
+
+---
+
+## Impact & Conclusion: Synthetix - Setting a New Standard in AI Data Processing UI/UX
+
+The Synthetix landing page successfully communicates a bold vision for the future of AI-driven data processing. It stands as a compelling portfolio piece, highlighting my profound expertise in:
+
+*   **Advanced UI/UX Design**: Crafting secure, intuitive, and visually stunning interfaces for complex, AI-driven platforms.
+*   **Premium Front-end Engineering**: Implementing sophisticated, performant, and highly interactive user experiences with modern frameworks and libraries.
+*   **Visual Storytelling**: Translating abstract AI and data processing concepts into engaging digital narratives through design and dynamic animations.
+*   **Performance Optimization**: Ensuring a smooth and responsive experience even with rich interactive elements, maintaining a high standard of web performance.
+
+This project underscores my exceptional ability to translate complex technical concepts into tangible, secure, and engaging digital experiences, setting a new benchmark for AI data processing landing page innovation and premium UI/UX.
