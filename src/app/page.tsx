@@ -48,7 +48,7 @@ export default async function Home() {
         />
       </section>
 
-      <section className="flex flex-col gap-1 sm:gap-2 mt-2 md:mt-4">
+      <section className="flex flex-col gap-1 pt-9 sm:gap-2 mt-2 md:mt-4">
         <AboutSection
           title={dict.about.title}
           content={dict.about.content}
